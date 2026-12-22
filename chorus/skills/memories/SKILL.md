@@ -1,6 +1,6 @@
 ---
-name: chorus
-description: How to read and write slips, the shared notes a ship keeps in its chorus cabinet. Use when a memory under chorus/ needs changing, or when a note should outlive this machine or reach other agents.
+name: memories
+description: How the chorus mod syncs slips, the shared notes in a ship's chorus cabinet, into the memory folder. Use when a memory under chorus/ in the memory folder needs reading, changing or removing.
 ---
 
 # Chorus slips
